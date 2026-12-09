@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio étudiant en systèmes, réseaux et sécurité.">
-  <title>Portfolio | Votre nom</title>
+  <meta name="description" content="Étudiant en systèmes, réseaux et sécurité / Stagiaire DevOps @Thales.">
+  <title>Alexandre PELTOT</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <nav class="navigation container" aria-label="Navigation principale">
-      <a class="logo" href="#accueil">Votre nom</a>
+      <a class="logo" href="#accueil">Alexandre PELTOT</a>
       <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
       <ul class="nav-links">
         <li><a href="#accueil">Accueil</a></li>
@@ -25,8 +25,10 @@
   <main>
     <section class="hero container" id="accueil">
       <div>
-        <p class="eyebrow">Étudiant en systèmes, réseaux et sécurité</p>
-        <h1>Bonjour, je suis <span>Votre nom</span>.</h1>
+        <p class="eyebrow">
+          Étudiant à l'EPITA en systèmes, réseaux et sécurité / Stagiaire DevOps chez Thales
+        </p>
+        <h1>Bonjour, je suis <span>Alexandre</span>.</h1>
         <p class="intro">Passionné par l'informatique, les réseaux et la cybersécurité, je développe mes compétences à travers ma formation et des projets pratiques.</p>
         <a class="button" href="#apropos">En savoir plus</a>
       </div>
@@ -46,26 +48,33 @@
       <ul class="skills">
         <li>Réseaux TCP/IP</li>
         <li>VLAN et routage</li>
+        <li>DevOps</li>
         <li>Linux</li>
         <li>Windows Server</li>
-        <li>Administration système</li>
-        <li>Notions de cybersécurité</li>
+        <li>Administration Linux et Windows</li>
+        <li>Cybersécurité</li>
       </ul>
-      <p class="note">Remplace cette liste par les technologies que tu maîtrises réellement.</p>
     </section>
 
     <section class="section section-muted" id="projets">
       <div class="container">
         <h2>Projets</h2>
         <article class="project">
-          <h3>Configuration d'un réseau local</h3>
-          <p>Mise en place d'un réseau local avec adressage IP, segmentation VLAN et règles de filtrage.</p>
-          <p class="project-tech">Technologies : à compléter selon ton projet.</p>
+          <h3>Configuration d'un bastion</h3>
+          <p>
+            Conception d'un bastion Linux virtualisé, administré via Ansible de façon idempotente et sécurisée (gestion des accès, chiffrement des mots de passe).
+            Déploiement DNS (avec transfert de zone) et DHCP, et supervision les 5 services de la DMZ avec Grafana pour une meilleure visualisation de l'état des
+            services. Établissement un tunnel IPSec entre le pare-feu et un concentrateur IPsec afin de permettre une communication entre DNS.
+          </p>
+          <p class="project-tech">Technologies : Linux, Stormshield, Ansible, Apache, Grafana</p>
         </article>
         <article class="project">
-          <h3>Laboratoire de virtualisation</h3>
-          <p>Création d'un environnement de test pour installer et administrer plusieurs machines virtuelles.</p>
-          <p class="project-tech">Outils : à compléter selon ton projet.</p>
+          <h3>Architecture Réseau et Sécurité</h3>
+          <p>Déploiement sur OpenStack une infrastructure de 11 machines (Windows Server 2025, Windows 11, Linux) autour d'un domaine Active Directory, segmentée
+            en 2 réseaux derrière pfSense. Automatisation du provisionnement et la configuration avec Terraform et Ansible. Durcissement des postes et serveurs
+            (GPO, LAPS, gestion des privilèges). Mis en place de scans OpenVAS authentifiés et correction de 63 vulnérabilités. Déploiement d'un VPN avec gestion
+            de certificats et d'accès au LAN.</p>
+          <p class="project-tech">Technologies : PfSense, Windows Server, Windows Active Directory, GPO, LAPS, OpenVAS, SMB, SSH, OpenVPN, PKI, Terraform, Ansible</p>
         </article>
       </div>
     </section>
@@ -73,16 +82,16 @@
     <section class="section container" id="contact">
       <h2>Contact</h2>
       <p>Vous souhaitez échanger avec moi au sujet d'un projet, d'un stage ou d'une opportunité ?</p>
-      <a class="button" href="mailto:votre.email@example.com">Me contacter</a>
+      <a class="button" href="alexandre.peltot@epita.fr">Me contacter</a>
       <p class="social-links">
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="www.linkedin.com/in/alexandre-peltot" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/" target="https://github.com/Draxolot" rel="noopener noreferrer">GitHub</a>
       </p>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">© <span id="year"></span> Votre nom — Portfolio personnel</div>
+    <div class="container">© <span id="year"></span> Alexandre PELTOT - site web personnel</div>
   </footer>
 
   <script src="script.js"></script>
